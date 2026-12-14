@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MoneyMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/mm_teal</item>
+        <item name="colorOnPrimary">@color/mm_text_on_teal</item>
+        <item name="colorPrimaryContainer">@color/mm_cyan</item>
+        <item name="colorOnPrimaryContainer">@color/mm_text_on_cyan</item>
+        <item name="colorSecondary">@color/mm_teal_dark</item>
+        <item name="colorSurface">@color/mm_surface</item>
+        <item name="android:colorBackground">@color/mm_cyan_bg</item>
+        <item name="android:statusBarColor">@color/mm_cyan</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="MoneyMateCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/mm_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeColor">@color/mm_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="MoneyMatePrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/mm_teal</item>
+        <item name="android:textColor">@color/mm_text_on_teal</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">50dp</item>
+    </style>
+
+    <style name="MoneyMateSecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/mm_surface</item>
+        <item name="android:textColor">@color/mm_teal_dark</item>
+        <item name="strokeColor">@color/mm_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="MoneyMateDangerButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/mm_danger_soft</item>
+        <item name="android:textColor">@color/mm_expense</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="MoneyMateNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/mm_teal_light</item>
+    </style>
+</resources>

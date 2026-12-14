@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Money Mate Brand Palette (from Reference Screenshots) -->
+    <color name="mm_cyan">#66FFFF</color>
+    <color name="mm_cyan_soft">#C8FFFF</color>
+    <color name="mm_cyan_bg">#F0FDFC</color>
+    <color name="mm_cyan_card_tint">#E6FDFD</color>
+    <color name="mm_teal">#009B95</color>
+    <color name="mm_teal_dark">#007974</color>
+    <color name="mm_teal_light">#CCFBF1</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="mm_surface">#FFFFFF</color>
+    <color name="mm_surface_variant">#F4FAFA</color>
+    <color name="mm_border">#DCEEEF</color>
+    <color name="mm_divider">#E6F2F2</color>
+
+    <!-- Typography -->
+    <color name="mm_text_primary">#0F172A</color>
+    <color name="mm_text_secondary">#64748B</color>
+    <color name="mm_text_hint">#94A3B8</color>
+    <color name="mm_text_on_cyan">#083344</color>
+    <color name="mm_text_on_teal">#FFFFFF</color>
+
+    <!-- Semantic Financial & Status Colors -->
+    <color name="mm_income">#16A34A</color>
+    <color name="mm_income_bg">#DCFCE7</color>
+    <color name="mm_expense">#EF4444</color>
+    <color name="mm_expense_bg">#FEE2E2</color>
+    <color name="mm_warning">#D97706</color>
+    <color name="mm_warning_bg">#FEF3C7</color>
+    <color name="mm_danger_soft">#FFE4E6</color>
+    <color name="mm_warm_banner">#FFF7E6</color>
+
+    <!-- Bottom Nav -->
+    <color name="mm_nav_active">#009B95</color>
+    <color name="mm_nav_inactive">#94A3B8</color>
+</resources>

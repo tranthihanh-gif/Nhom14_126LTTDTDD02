@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Money Mate</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_transactions">Giao dịch</string>
+    <string name="nav_add">Thêm</string>
+    <string name="nav_treesaves">TREE SAVES</string>
+    <string name="nav_statistics">Thống kê</string>
+</resources>
