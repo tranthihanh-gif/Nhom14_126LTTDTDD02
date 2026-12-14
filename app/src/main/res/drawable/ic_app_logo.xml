@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#66FFFF" android:pathData="M0,0h108v108h-108z"/>
+    <!-- Wallet body -->
+    <path android:fillColor="#009B95" android:pathData="M24,36 C24,29.4 29.4,24 36,24 L72,24 C78.6,24 84,29.4 84,36 L84,74 C84,80.6 78.6,86 72,86 L36,86 C29.4,86 24,80.6 24,74 Z"/>
+    <!-- Inner white smiling face -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32,42 C32,37.6 35.6,34 40,34 L68,34 C72.4,34 76,37.6 76,42 L76,68 C76,72.4 72.4,76 68,76 L40,76 C35.6,76 32,72.4 32,68 Z"/>
+    <!-- Strap -->
+    <path android:fillColor="#007974" android:pathData="M64,49 L86,49 C88.2,49 90,50.8 90,53 L90,59 C90,61.2 88.2,63 86,63 L64,63 C60.7,63 58,60.3 58,57 L58,55 C58,51.7 60.7,49 64,49 Z"/>
+    <path android:fillColor="#66FFFF" android:pathData="M65,56m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Eyes & smile -->
+    <path android:fillColor="#083344" android:pathData="M44,52m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0"/>
+    <path android:fillColor="#083344" android:pathData="M56,52m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0"/>
+    <path android:strokeColor="#083344" android:strokeWidth="2.4" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M46,59 Q50,64 54,59"/>
+    <!-- Gold Coin -->
+    <path android:fillColor="#F59E0B" android:pathData="M74,25m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"/>
+    <path android:fillColor="#FEF3C7" android:pathData="M74,25m-6.5,0a6.5,6.5 0,1 1,13 0a6.5,6.5 0,1 1,-13 0"/>
+</vector>
