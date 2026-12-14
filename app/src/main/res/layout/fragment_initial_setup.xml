@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mm_cyan_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/mm_cyan"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Thiết lập ban đầu"
+            android:textColor="@color/mm_text_on_cyan"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BƯỚC 1/1 • KHỞI TẠO CƠ BẢN"
+                android:textColor="@color/mm_teal_dark"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Một khởi đầu nhỏ, một kế hoạch lớn."
+                android:textColor="@color/mm_text_primary"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Đơn vị tiền tệ"
+                android:textColor="@color/mm_text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerCurrency"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input_box"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Số dư ban đầu"
+                android:textColor="@color/mm_text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etInitialBalance"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input_box"
+                android:hint="Ví dụ: 5000000"
+                android:inputType="numberDecimal"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="3000000"
+                android:textColor="@color/mm_text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Danh mục thu chi mặc định"
+                android:textColor="@color/mm_text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:id="@+id/gridDefaultCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:columnCount="2">
+
+                <CheckBox android:id="@+id/cbCatFood" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Ăn uống" />
+                <CheckBox android:id="@+id/cbCatTransport" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Di chuyển" />
+                <CheckBox android:id="@+id/cbCatStudy" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Học tập" />
+                <CheckBox android:id="@+id/cbCatShopping" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Mua sắm" />
+                <CheckBox android:id="@+id/cbCatFun" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Giải trí" />
+                <CheckBox android:id="@+id/cbCatBill" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Hóa đơn" />
+                <CheckBox android:id="@+id/cbCatHealth" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Sức khỏe" />
+                <CheckBox android:id="@+id/cbCatOther" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:checked="true" android:text="Khác" />
+            </GridLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pet_floating"
+                android:padding="12dp"
+                android:text="Bạn luôn có thể thêm, sửa hoặc tùy chỉnh danh mục và ngân sách bất kỳ lúc nào sau này."
+                android:textColor="@color/mm_teal_dark"
+                android:textSize="12sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFinishSetup"
+                style="@style/MoneyMatePrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="✓  Hoàn tất thiết lập" />
+
+            <TextView
+                android:id="@+id/tvSkipSetup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:padding="6dp"
+                android:text="Bỏ qua, vào trang chủ"
+                android:textColor="@color/mm_teal_dark"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
