@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mm_cyan">#38E5E5</color>
+    <color name="mm_cyan_soft">#164E63</color>
+    <color name="mm_cyan_bg">#0B161A</color>
+    <color name="mm_cyan_card_tint">#132A30</color>
+    <color name="mm_teal">#00B8AE</color>
+    <color name="mm_teal_dark">#008F88</color>
+    <color name="mm_teal_light">#134E4A</color>
+
+    <color name="mm_surface">#122228</color>
+    <color name="mm_surface_variant">#1A2E35</color>
+    <color name="mm_border">#233D45</color>
+    <color name="mm_divider">#1F353D</color>
+
+    <color name="mm_text_primary">#F1F5F9</color>
+    <color name="mm_text_secondary">#94A3B8</color>
+    <color name="mm_text_hint">#64748B</color>
+    <color name="mm_text_on_cyan">#042F2E</color>
+    <color name="mm_text_on_teal">#FFFFFF</color>
+
+    <color name="mm_income">#4ADE80</color>
+    <color name="mm_income_bg">#14532D</color>
+    <color name="mm_expense">#F87171</color>
+    <color name="mm_expense_bg">#451A1A</color>
+    <color name="mm_warning">#FBBF24</color>
+    <color name="mm_warning_bg">#452A0A</color>
+    <color name="mm_danger_soft">#3B151B</color>
+    <color name="mm_warm_banner">#2D2416</color>
+
+    <color name="mm_nav_active">#2DD4BF</color>
+    <color name="mm_nav_inactive">#64748B</color>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/transactionListFragment"
+        android:icon="@drawable/ic_nav_transactions"
+        android:title="@string/nav_transactions" />
+    <item
+        android:id="@+id/addTransactionFragment"
+        android:icon="@drawable/ic_nav_add"
+        android:title="@string/nav_add" />
+    <item
+        android:id="@+id/treeSavesFragment"
+        android:icon="@drawable/ic_nav_treesaves"
+        android:title="@string/nav_treesaves" />
+    <item
+        android:id="@+id/statisticsFragment"
+        android:icon="@drawable/ic_nav_statistics"
+        android:title="@string/nav_statistics" />
+</menu>

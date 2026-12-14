@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/welcomeFragment">
+
+    <!-- GROUP 1: AUTH & INITIAL SETUP -->
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.nhom14.moneymate.ui.auth.WelcomeFragment"
+        android:label="Chào mừng" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nhom14.moneymate.ui.auth.LoginFragment"
+        android:label="Đăng nhập" />
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.nhom14.moneymate.ui.auth.RegisterFragment"
+        android:label="Đăng ký" />
+
+    <fragment
+        android:id="@+id/initialSetupFragment"
+        android:name="com.nhom14.moneymate.ui.auth.InitialSetupFragment"
+        android:label="Thiết lập ban đầu" />
+
+    <!-- GROUP 2: HOME & TRANSACTIONS -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nhom14.moneymate.ui.home.HomeFragment"
+        android:label="Trang chủ" />
+
+    <fragment
+        android:id="@+id/transactionListFragment"
+        android:name="com.nhom14.moneymate.ui.transaction.TransactionListFragment"
+        android:label="Giao dịch" />
+
+    <fragment
+        android:id="@+id/addTransactionFragment"
+        android:name="com.nhom14.moneymate.ui.transaction.AddTransactionFragment"
+        android:label="Thêm giao dịch" />
+
+    <fragment
+        android:id="@+id/transactionDetailFragment"
+        android:name="com.nhom14.moneymate.ui.transaction.TransactionDetailFragment"
+        android:label="Chi tiết giao dịch" />
+
+    <fragment
+        android:id="@+id/editTransactionFragment"
+        android:name="com.nhom14.moneymate.ui.transaction.EditTransactionFragment"
+        android:label="Sửa giao dịch" />
+
+    <!-- GROUP 3: CATEGORIES -->
+    <fragment
+        android:id="@+id/categoryListFragment"
+        android:name="com.nhom14.moneymate.ui.category.CategoryListFragment"
+        android:label="Danh mục" />
+
+    <fragment
+        android:id="@+id/addEditCategoryFragment"
+        android:name="com.nhom14.moneymate.ui.category.AddEditCategoryFragment"
+        android:label="Thêm / Sửa danh mục" />
+
+    <!-- GROUP 4: BUDGETS -->
+    <fragment
+        android:id="@+id/budgetFragment"
+        android:name="com.nhom14.moneymate.ui.budget.BudgetFragment"
+        android:label="Điều chỉnh ngân sách" />
+
+    <fragment
+        android:id="@+id/budgetNotificationFragment"
+        android:name="com.nhom14.moneymate.ui.budget.BudgetNotificationFragment"
+        android:label="Thông báo ngân sách" />
+
+    <!-- GROUP 5: STATISTICS -->
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.nhom14.moneymate.ui.statistics.StatisticsFragment"
+        android:label="Thống kê" />
+
+    <!-- GROUP 6: PET COMPANION -->
+    <fragment
+        android:id="@+id/petStatusFragment"
+        android:name="com.nhom14.moneymate.ui.pet.PetStatusFragment"
+        android:label="Bạn đồng hành PET" />
+
+    <!-- GROUP 7: TREE SAVES -->
+    <fragment
+        android:id="@+id/treeSavesFragment"
+        android:name="com.nhom14.moneymate.ui.treesaves.TreeSavesFragment"
+        android:label="TREE SAVES" />
+
+    <fragment
+        android:id="@+id/createSavingGoalFragment"
+        android:name="com.nhom14.moneymate.ui.treesaves.CreateSavingGoalFragment"
+        android:label="Tạo mục tiêu mới" />
+
+    <fragment
+        android:id="@+id/savingGoalDetailFragment"
+        android:name="com.nhom14.moneymate.ui.treesaves.SavingGoalDetailFragment"
+        android:label="Vườn của bạn" />
+
+    <fragment
+        android:id="@+id/savingTransactionFragment"
+        android:name="com.nhom14.moneymate.ui.treesaves.SavingTransactionFragment"
+        android:label="Giao dịch tiết kiệm" />
+
+    <fragment
+        android:id="@+id/achievementsFragment"
+        android:name="com.nhom14.moneymate.ui.treesaves.AchievementsFragment"
+        android:label="Thành tựu của bạn" />
+
+    <!-- GROUP 8: SETTINGS & BACKUP -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.nhom14.moneymate.ui.settings.SettingsFragment"
+        android:label="Cài đặt" />
+
+    <fragment
+        android:id="@+id/backupRestoreFragment"
+        android:name="com.nhom14.moneymate.ui.settings.BackupRestoreFragment"
+        android:label="Sao lưu / Khôi phục" />
+
+    <fragment
+        android:id="@+id/backupResultFragment"
+        android:name="com.nhom14.moneymate.ui.settings.BackupResultFragment"
+        android:label="Kết quả sao lưu" />
+
+</navigation>
